@@ -12,3 +12,5 @@ We tried using GEOMETRY data type - but it ends up requiring PostGIS DB extensio
 
 Reference:
 https://stackoverflow.com/questions/1196415/what-datatype-to-use-when-storing-latitude-and-longitude-data-in-sql-databases
+
+Screen Shot 2021-03-18 at 4.14.09 PM
