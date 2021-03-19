@@ -6,8 +6,13 @@ https://youtu.be/SAUvlkTDMM4
 1. install npm express-fileupload ( express middleware)
 https://www.npmjs.com/package/express-fileupload
 
-2.  specify req. field name from the component ( so that it will know which field is associated with img)
-3.  you want req.files.'fieldname'.name (= file name), and req.files.'fieldname'.data (= data to be saved as blob)
+2. server/index.js. Register middleware
+const fileUpload = require('express-fileupload');
+app.use(fileUpload());
+
+
+3.  specify req. field name from the component ( so that it will know which field is associated with img)
+4.  you want req.files.'fieldname'.name (= file name), and req.files.'fieldname'.data (= data to be saved as blob)
  
 
 
