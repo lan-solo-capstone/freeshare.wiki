@@ -9,7 +9,7 @@ git pull
 
 2) Stage changes, commit, and push to LOCAL branch -> "git add . , git commit -m ‘ ', git push origin newBranchName"
 
-### **THEN, EITHER:**
+**THEN, EITHER:**
 
 3) Switch to existing local branch and merge -> "git checkout newBranchName"
 4) Merge -> "git merge main newBranchName"
