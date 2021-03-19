@@ -3,6 +3,7 @@ Proper Git Hygiene/Git Workflow to Follow:
 0) Before you create a branch, make sure you have the latest changes
 
 git checkout main
+
 git pull
 
 1) Create local branch to start working on -> "git checkout -b newBranchName"
