@@ -15,7 +15,7 @@ Proper Git Hygiene/Git Workflow to Follow:
 3) Switch to existing local branch and merge -> "git checkout newBranchName"
 4) Merge -> "git merge main newBranchName"
 
-OR, IF YOU HAVE NO OLD CHANGES:
+**OR, IF YOU HAVE NO OLD CHANGES:**
 
 3) Create and switch to brand new branch -> "git checkout -b newerThanNewBranchName"
 4) No merging necessary for new branch
