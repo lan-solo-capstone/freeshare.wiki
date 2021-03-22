@@ -1,1 +1,0 @@
-https://www.geeksforgeeks.org/how-to-convert-blob-to-base64-encoding-using-javascript/
