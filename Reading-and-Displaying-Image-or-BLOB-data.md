@@ -11,3 +11,5 @@ https://www.digitalocean.com/docs/spaces/resources/s3-sdk-examples/
 https://firebase.google.com/docs/storage/web/start
 https://youtu.be/XeiOnkEI7XI
 https://youtu.be/SvTfX7t_qSc
+
+https://dev.to/itnext/how-to-do-image-upload-with-firebase-in-react-cpj
