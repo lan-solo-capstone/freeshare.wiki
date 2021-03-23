@@ -1,4 +1,4 @@
-### Image Upload
+### Image Upload --- completed as of 03/21/21
 
 1. User will upload images using "attach file" on the item upload page.  ( Can be single or multiple files).
 2. Selection of file will update the NewItemForm component local state.
@@ -9,7 +9,7 @@
 7. Then, in the same API call,  the file information is saved one by one, and at the end of each instance creation, magic method is invoked to associate each photo to the created item in the step 6.
 8. This completes the saving of the item and item's file data in the Item and ItemPhoto table.
 
-### Retrieving the File/Images
+### Retrieving the File/Images - WIP as of 03/23/21
 1. Insread of saving file blob in the ItemPhoto BLOB field, it will be saved in the external file storage space (Firebase storage?).
 2. Immediately after saving in the external strage, the imagefileURL is retrived and passed back to the application.
 3. Application will send the imageUrl from step2, send it to API to save the url data in ItemPhoto imageURL field as text.
