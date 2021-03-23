@@ -2,6 +2,10 @@
 
 https://firebase.google.com/docs/storage/web/start
 
+https://youtu.be/mmmaeHBCTOw
+
+
+
 ### Digital Ocean
 https://www.digitalocean.com/docs/spaces/resources/s3-sdk-examples/
 
