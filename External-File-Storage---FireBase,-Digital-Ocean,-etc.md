@@ -2,6 +2,8 @@
 
 https://firebase.google.com/docs/storage/web/start
 
+https://dev.to/itnext/how-to-do-image-upload-with-firebase-in-react-cpj
+
 https://youtu.be/mmmaeHBCTOw
 
 
