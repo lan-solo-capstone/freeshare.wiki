@@ -1,0 +1,11 @@
+### Firebase
+
+https://firebase.google.com/docs/storage/web/start
+
+### Digital Ocean
+https://www.digitalocean.com/docs/spaces/resources/s3-sdk-examples/
+
+
+
+### external storage comparison - articles
+https://stackshare.io/stackups/digitalocean-vs-firebase
