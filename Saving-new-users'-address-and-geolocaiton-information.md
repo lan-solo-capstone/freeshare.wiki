@@ -1,6 +1,6 @@
 1. User submit address from front end UI
 2. React layer captures the entered address information from the browser input.
-3. Front end will make an Axios call to Mapbox api ( or alternative geolocation api)by sending the address information collected from the strep 2.
-4. Axios call will return the geoLocation (latitude and longitude) information about the requested address data.
-5. Dispatch second Axios call to trigger api/post or API/put request to pass the address information from step 2 & geolocation information from step 4 to be saved in the database.
-6. New user data is created and saved in with database with latitude and longitude data
+3. Front end will make an Axios call to backend with user address information. 
+4. Backend API route calls Mapbox api ( or alternative geolocation api)to resolve address into geocoords(latitude, longitude). Using first result providing it has a match relevance of 0.9 or higher. Otherwise, defaults to center of NY.
+5. Backend API route then updates the database with user information and latitude/longitude.
+6. New user record is returned to front end and put on state.
