@@ -1,5 +1,5 @@
 1. Deploy the latest main branch code.
-2. Reseed data.
+2. Re-seed data.
 3. Test log in with existing user
 4. Test Map display for all items & single view from the web component.
 5. Click on map pin to display the web component from Mapbox.
